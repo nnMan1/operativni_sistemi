@@ -37,7 +37,6 @@ int main() {
 
         int status;
         waitpid(pid, &status, 0);
-        printf("PID:%d kod%d\n", pid, WEXITSTATUS(status));
     }
     
 
