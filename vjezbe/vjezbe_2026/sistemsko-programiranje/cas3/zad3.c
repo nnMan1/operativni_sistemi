@@ -17,10 +17,12 @@ void* posao(void *arg) {
     pthread_barrier_wait(&start);
 
     for(int i=0;i<200;i++) {
-        write(1, buff, 2);
+        write(1, buff, 1);
         if(i % 5 == 0) 
             sched_yield();
     }
+
+    return NULL;
 }
 
 int main() {

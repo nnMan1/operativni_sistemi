@@ -9,7 +9,7 @@ void* posao(void *arg) {
     int id = *(int*)arg;
 
     for(int i=0;i<10;i++) {
-        printf("[Nit: %d]: Pozdrav%d\n", id, i);
+        printf("[Nit: %d]: Pozdrav %d\n", id, i);
         usleep(id*100000);
     }
 

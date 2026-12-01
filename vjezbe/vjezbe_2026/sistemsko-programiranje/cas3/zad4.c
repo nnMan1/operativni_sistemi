@@ -7,8 +7,6 @@
 long brojac = 0;
 
 void* posao(void *arg) {
-    int id = *(int*)arg;
-
     for(int i=0;i<1000000;i++) 
         brojac++;
 
@@ -27,7 +25,7 @@ int main() {
     for(int i=0;i<N;i++)
         pthread_join(nit[i], NULL);
 
-    printf("Brojac = %d\n", brojac);
+    printf("Brojac = %ld\n", brojac);
 
     return 0;
 }

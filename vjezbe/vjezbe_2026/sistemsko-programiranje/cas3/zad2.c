@@ -20,7 +20,7 @@ void* posao(void *arg) {
     globalna += 10;
     *dinamicka += 5;
 
-    printf("[NIT: %d]: Globablna: %p, Dinamicka: %p, Lokalna %p\n", id, &globalna, dinamicka, &lokalna);
+    printf("[NIT: %d]: Globalna: %p, Dinamicka: %p, Lokalna: %p\n", id, &globalna, dinamicka, &lokalna);
     int *rezultat = malloc(sizeof(int));
     *rezultat = id * 10;
 
