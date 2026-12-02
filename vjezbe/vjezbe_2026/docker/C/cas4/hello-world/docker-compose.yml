@@ -1,0 +1,34 @@
+services:
+  zbir-brojeva:
+    build: 
+      context: .
+      dockerfile: dockerfile
+    image: "zbir-brojeva:v1"
+    tty: true
+    stdin_open: true
+    volumes:
+      - moj-volume:/app/data
+      - ${PWD}/backup:/app/backup
+  
+  sistemske:
+    build: 
+      context: .
+      dockerfile: drugi.dockerfile
+      args:
+        - USER_NAME=marko
+        - USER_ID=1000
+        - GROUP_NAME=marko
+        - GROUP_ID=1000
+    image: "sistemske:v1"
+    tty: true
+    stdin_open: true
+    volumes:
+      - moj-volume:/app/data
+      - ${PWD}/backup:/app/backup
+    environment:
+      - IME=${IME}
+      - BROJ_INDEXA=${BROJ_INDEXA}
+      - SMJER=${SMJER}
+
+volumes:
+  moj-volume:
