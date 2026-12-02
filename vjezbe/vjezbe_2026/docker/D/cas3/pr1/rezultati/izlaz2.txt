@@ -1,0 +1,3 @@
+Vrijednost sistemske promejnjive IME je Janko
+argv[0] = ./main
+36

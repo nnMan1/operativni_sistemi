@@ -1,0 +1,1 @@
+docker build -t promjenjive-okruzenja  -f drugi.dockerfile .

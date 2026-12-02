@@ -1,0 +1,1 @@
+docker run -it --env-file .env -v ./rez:/app/data -e OUT_PATH="data/izlaz.txt" --rm promjenjive-okruzenja

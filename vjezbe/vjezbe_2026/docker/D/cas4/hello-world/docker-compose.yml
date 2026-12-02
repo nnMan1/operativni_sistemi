@@ -1,0 +1,14 @@
+services:
+    zbir-brojeva: 
+        build: 
+            context: .
+            dockerfile: Dockerfile
+        image: "zbir:v1.0"
+        tty: true
+        stdin_open: true
+        volumes:
+            - zbir-brojeva:/app/data
+            - ${PWD}/backup:/app/backup
+
+volumes:
+    zbir-brojeva:
